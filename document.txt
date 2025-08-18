@@ -1,0 +1,3 @@
+Learning means teaching a model from scratch using huge datasets.
+Fine-tuning means adjusting a pre-trained model on a smaller, specific dataset.
+Examples: ChatGPT, LLaMA, Falcon, Mistral, BERT, etc.
